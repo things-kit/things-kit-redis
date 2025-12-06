@@ -5,7 +5,7 @@ go 1.21
 require (
 	github.com/redis/go-redis/v9 v9.4.0
 	github.com/spf13/viper v1.18.2
-	github.com/things-kit/things-kit-cache v0.0.0
+	github.com/things-kit/things-kit-cache v0.1.0
 	go.uber.org/fx v1.20.1
 )
 
@@ -36,4 +36,3 @@ require (
 
 // Replace with local path for development
 // Remove this before publishing
-replace github.com/things-kit/things-kit-cache => ../things-kit-cache
